@@ -7,12 +7,12 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
-	<PropertyGroup Condition="'$(ContinuousIntegrationBuild)' != 'true'">
-		<EnableSourceLink>false</EnableSourceLink>
-		<EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
-	</PropertyGroup>
+    <PropertyGroup Condition="'$(ContinuousIntegrationBuild)' != 'true'">
+        <EnableSourceLink>false</EnableSourceLink>
+        <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+    </PropertyGroup>
 
-	<ItemGroup>
+    <ItemGroup>
         <PackageReference Include="MSTest" Version="4.5.1" />
     </ItemGroup>
 
